@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Quản lý danh sách sinh viên</h1>
+
+      <form id="student-form" class="form">
+        <div class="row">
+          <input id="name" type="text" placeholder="Tên sinh viên" />
+          <input id="age" type="number" placeholder="Tuổi" />
+        </div>
+        <div class="row">
+          <input id="class" type="text" placeholder="Lớp" />
+          <button id="add-btn" type="submit">Thêm sinh viên</button>
+        </div>
+      </form>
+
+      <input id="search" type="search" placeholder="Tìm kiếm sinh viên..." />
+
+      <table id="students-table">
+        <thead>
+          <tr>
+            <th>Tên</th>
+            <th>Tuổi</th>
+            <th>Lớp</th>
+            <th>Hành động</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <script src="./index.js"></script>
+  </body>
+</html>

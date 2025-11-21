@@ -1,0 +1,60 @@
+/* Virtual keyboard styles */
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: #f3f3f3;
+  margin: 24px;
+}
+.keyboard-app {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+#output {
+  width: 100%;
+  resize: none;
+  height: 96px;
+  padding: 26px 28px;
+  font-size: 40px;
+  border-radius: 12px;
+  border: 2px solid #e0e0e0;
+  background: white;
+  color: #333;
+}
+
+.keyboard {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin-top: 28px;
+  align-items: flex-start;
+}
+.key {
+  width: 96px;
+  height: 96px;
+  background: #0a78ff;
+  color: white;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 34px;
+  cursor: pointer;
+  user-select: none;
+  border: 0;
+}
+.key:active {
+  transform: translateY(2px);
+}
+.key.delete {
+  background: #d24444;
+}
+
+
+.spacer {
+  width: 96px;
+  height: 96px;
+  visibility: hidden;
+}

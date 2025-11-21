@@ -1,0 +1,94 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+h1 {
+  text-align: center;
+}
+
+.header {
+  background-color: tomato;
+  padding: 20px;
+}
+#todo-form {
+  display: flex;
+  margin-bottom: 20px;
+}
+input[type="text"] {
+  width: 70%;
+  padding: 8px;
+  border: 0;
+}
+#todo-form button {
+  width: 30%;
+  border: 0;
+}
+button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+ul {
+  list-style: none;
+  padding: 0;
+}
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px;
+  border-bottom: 1px solid #ccc;
+}
+
+.todo-item {
+  cursor: pointer;
+  padding: 6px 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+.todo-item::before {
+  display: none; /* hidden by default */
+  position: absolute;
+  content: "✓";
+  top: 50%;
+  left: 10px;
+  transform: translateY(-50%);
+  font-weight: bold;
+  color: white;
+}
+
+.todo-item.selected::before {
+  display: block; /* show only when selected */
+}
+
+li:nth-child(odd) {
+  background-color: rgb(233, 231, 231);
+}
+
+li:nth-child(even) {
+  background-color: gainsboro;
+}
+
+.todo-item.selected {
+  background-color: gray;
+  text-decoration: line-through;
+}
+.todo-item .actions {
+  margin-left: 12px;
+}
+
+.actions button {
+  margin-left: 5px;
+}
+
+.ri-check-line {
+  width: 30px;
+  height: 30px;
+  color: red;
+}
+
+.appear {
+  display: block;
+}
